@@ -211,17 +211,19 @@ h1, h2, h3, h4, h5, h6, .logo {
     display: flex;
     align-items: flex-end;
     justify-content: center;
+    gap: clamp(1.25rem, 2.5vw, 2rem);
     margin-top: 0;
 }
 
 .hero-covers img {
     width: clamp(130px, 16vw, 210px);
     height: auto;
+    transform-origin: bottom center;
 }
 
-.hero-covers img + img {
-    margin-left: clamp(-2rem, -2.5vw, -1.25rem);
-}
+.hero-covers img:nth-child(1) { transform: rotate(-10deg); }
+.hero-covers img:nth-child(2) { transform: translateY(-14px); }
+.hero-covers img:nth-child(3) { transform: rotate(10deg); }
 
 /* ===== SECCIONES DE LIBRO ===== */
 .book-section {
@@ -633,8 +635,11 @@ footer p { max-width: 65ch; margin: 0 auto; }
     .hero {
         padding: 2.5rem 1.15rem 3.5rem;
     }
-    .hero-covers img { width: 104px; }
-    .hero-covers img + img { margin-left: -1rem; }
+    .hero-covers { gap: 0.5rem; }
+    .hero-covers img { width: 92px; }
+    .hero-covers img:nth-child(1) { transform: rotate(-5deg); }
+    .hero-covers img:nth-child(2) { transform: translateY(-6px); }
+    .hero-covers img:nth-child(3) { transform: rotate(5deg); }
     .hero-actions { display: none; }
 
     .book-section {
