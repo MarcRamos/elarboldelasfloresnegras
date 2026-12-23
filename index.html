@@ -5,194 +5,179 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
     <title>El Árbol de las Flores Negras - Trilogía de Fantasía Oscura</title>
-    <meta name="description" content="Saga El Árbol de las Flores Negras: trilogía de fantasía oscura, blog del disco de metal épico y blog del juego de mesa La Quinta Essència.">
-    <script>!function(){var t=localStorage.getItem('theme-preference');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');else if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark')}();</script>
+    <meta name="description" content="Saga El Árbol de las Flores Negras: trilogía de fantasía oscura de Marc Ramos Bruach. Descubre los tres libros de la saga.">
     <link rel="stylesheet" href="assets/css/style.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=optional" rel="stylesheet"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IM+Fell+English&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navegación -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-links">
-                <a href="#home">Inicio</a>
-                <div class="nav-dropdown">
-                    <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Blogs</button>
-                    <div class="nav-dropdown-menu">
-                        <a href="blog/essencia/index.html">La Quinta Essència</a>
-                        <a href="blog/disco/index.html">Disco de la Trilogia</a>
-                    </div>
-                </div>
-            </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Tema: Auto" title="Tema: Auto (clic para cambiar)"></button>
-            <span id="theme-label" class="theme-label">Auto</span>
-        </div>
-    </nav>
-
     <main>
     <!-- HERO -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <header class="hero-content">
-            <h1 class="main-title">El Árbol de las <span style="color: rgb(var(--crimson-rgb)); text-shadow: 0 0 15px rgb(var(--crimson-rgb) / 0.3);">Flores Negras</span></h1>
-        </header>
-
-        <div class="container" id="libros">
-            
-            <div class="carousel-wrapper" role="region" aria-label="Llibres de la trilogia" aria-roledescription="carrusel">
-                <button class="carousel-btn prev" aria-label="Anterior" disabled>&#8249;</button>
-                <div class="carousel-track" id="carouselTrack">
-                    <!-- Libro 1 -->
-                    <div class="book-slide" role="group" aria-roledescription="diapositiva" aria-label="Libro I: El Misterio del Bosque Gris" tabindex="0">
-                        <div class="book-cover-wrapper">
-                             <img src="assets/images/portadas/El-misterio-del-Bosque-Gris.webp"
-                                  srcset="assets/images/portadas/El-misterio-del-Bosque-Gris-480w.webp 480w, assets/images/portadas/El-misterio-del-Bosque-Gris-768w.webp 768w"
-                                  sizes="(max-width: 768px) 100vw, 400px"
-                                  loading="eager" fetchpriority="high"
-                                  width="300" height="450"
-                                  alt="Portada de El Misterio del Bosque Gris">
-                        </div>
-                        <div class="book-details">
-                            <span class="book-number">Libro 1</span>
-                            <h2>El Misterio del Bosque Gris</h2>
-                            <div class="sinopsis-wrapper">
-                                <div id="more-1" class="fulltext" hidden aria-live="polite">
-                                    <p>Donald Talonne es un joven campesino que vive en la ciudad de Forbbings, situada en las faldas de los Montes Cercanos. Junto con su amigo Ron, ha descubierto en el Bosque Gris un enigmático cofre que cambiará su vida por completo. Su único contenido, una extraña semilla, lleva consigo una maldición que condenará al pueblo entero. Pero poco sospechan de la verdadera magnitud de este suceso.</p>
-                                    <p>Si el árbol de las flores negras llegara a florecer, la Orden del Mal volvería a reinar. Haigol, el líder de la Orden del Bien, sabe que el fuego de dragón es la única arma capaz de destruir el árbol. Ha recibido una carta con un mensaje desconcertante: Donald es el elegido para liberar al último dragón azul.</p>
-                                    <p>En una misión de la que depende la suerte del mundo, Donald y su compañero deberán llegar hasta el otro lado de la región de Tartamian para rescatar al último dragón azul. El mago Haigol les guiará para que Donald descubra el verdadero poder que reside en su interior.</p>
-                                </div>
-                                <button aria-expanded="false" aria-controls="more-1" class="read-more-btn"><span class="text">Leer más</span></button>
-                            </div>
-                            <div class="book-meta">
-                                <div class="rating-box">
-                                    <span class="star-rating" data-rating="4.5" role="img" aria-label="4.5 de 5 estrellas"></span>
-                                    <span class="rating-text">4.5/5</span>
-                                    <a href="https://www.goodreads.com/book/show/32884751-el-misterio-del-bosque-gris" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
-                                </div>
-                                <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
-                                <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
-                            </div>
-                            <div class="book-video-wrapper">
-                                <a href="https://www.youtube.com/watch?v=Fg9pwGJ4kY8" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
-                                    <p class="video-caption">🎬 Haz clic para ver el tráiler oficial en YouTube</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Libro 2 -->
-                    <div class="book-slide" role="group" aria-roledescription="diapositiva" aria-label="Libro II: Las Sombras del Mal" tabindex="0">
-                        <div class="book-cover-wrapper">
-                             <img src="assets/images/portadas/Las-sombras-del-mal.webp"
-                                  srcset="assets/images/portadas/Las-sombras-del-mal-480w.webp 480w"
-                                  sizes="(max-width: 768px) 100vw, 400px"
-                                  loading="lazy"
-                                  width="300" height="450"
-                                  alt="Portada de Las Sombras del Mal">
-                        </div>
-                        <div class="book-details">
-                            <span class="book-number">Libro 2</span>
-                            <h2>Las Sombras del Mal</h2>
-                            <div class="sinopsis-wrapper">
-                                <p class="book-sinopsis-short">
-                                    El tiempo corre en su contra. El árbol de las flores negras está creciendo. Rumores bajo el suelo pronostican el final de Forbbings. Las amenazas no dejan de crecer: la lluvia maldita en Lobos, la insurrección sectaria en Crossfaith...
-                                </p>
-                                <div id="more-2" class="fulltext" hidden aria-live="polite">
-                                    <p>La Orden del Mal ha conseguido nuevos adeptos y prepara nuevas maniobras para evitar que el elegido pueda completar su misión. Haigol debe ganarse la confianza del campesino, mantener la moral alta y ofrecerle un regalo… pero la Orden del Mal quiere arrebatarle toda la esperanza.</p>
-                                    <p>Por otro lado, Donald se siente cada vez más cerca de la magia. La Luz comienza a crecer en su interior. Su poder será lo único que le salvará de caer en las sombras del Mal.</p>
-                                </div>
-                                <button aria-expanded="false" aria-controls="more-2" class="read-more-btn"><span class="text">Leer más</span></button>
-                            </div>
-                            <div class="book-meta">
-                                <div class="rating-box">
-                                    <span class="star-rating" data-rating="5.0" role="img" aria-label="5 de 5 estrellas"></span>
-                                    <span class="rating-text">5/5</span>
-                                    <a href="https://www.goodreads.com/book/show/42744872-las-sombras-del-mal" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
-                                </div>
-                                <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
-                                <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
-                            </div>
-                            <div class="book-video-wrapper">
-                                <a href="https://www.youtube.com/watch?v=ciIKTyzYPow" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
-                                    <p class="video-caption">🎬 Haz clic para ver el tráiler oficial en YouTube</p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Libro 3 -->
-                    <div class="book-slide" role="group" aria-roledescription="diapositiva" aria-label="Libro III: Ser Fuego de Dragón" tabindex="0">
-                        <div class="book-cover-wrapper">
-                             <img src="assets/images/portadas/Ser-fuego-de-dragon.webp"
-                                  srcset="assets/images/portadas/Ser-fuego-de-dragon-480w.webp 480w, assets/images/portadas/Ser-fuego-de-dragon-768w.webp 768w, assets/images/portadas/Ser-fuego-de-dragon-1200w.webp 1200w"
-                                  sizes="(max-width: 768px) 100vw, 400px"
-                                  loading="lazy"
-                                  width="300" height="450"
-                                  alt="Portada de Ser Fuego de Dragón">
-                        </div>
-                        <div class="book-details">
-                            <span class="book-number">Libro 3 (Final de la saga)</span>
-                            <h2>Ser Fuego de Dragón</h2>
-                            <div class="sinopsis-wrapper">
-                                <p class="book-sinopsis-short">
-                                    Donald Talonne descubrió su destino en “El misterio del Bosque Gris” y se vio atrapado en sus más temidas pesadillas en “Las Sombras del Mal”. Ahora continúa su viaje hacia la Isla Nublada, donde le espera el último dragón azul.
-                                </p>
-                                <div id="more-3" class="fulltext" hidden aria-live="polite">
-                                    <p>El mundo observa conmocionado el crecimiento del árbol de las flores negras. En las ramas, que alcanzan ya las nubes, se aprecian oscuros bultos palpitantes.</p>
-                                    <p>Nuestros protagonistas tomarán senderos distintos. Ronald se prepara para la batalla con el ejército de Edward bajo la tutela del general Dusk. Donald, junto a Haigol, llega a la Isla Nublada donde le aguarda el dragón azul, pero se encontrará con algo inesperado.</p>
-                                    <p>Las criaturas mágicas de Tartamian salen de sus cuevas, madrigueras y bosques; han oído la voz de alarma. Si no unen fuerzas con los magos, no habrá futuro para nadie.</p>
-                                </div>
-                                <button aria-expanded="false" aria-controls="more-3" class="read-more-btn"><span class="text">Leer más</span></button>
-                            </div>
-                            <div class="book-meta">
-                                <div class="rating-box">
-                                    <span class="star-rating" data-rating="5.0" role="img" aria-label="5 de 5 estrellas"></span>
-                                    <span class="rating-text">5/5</span>
-                                    <a href="https://www.goodreads.com/book/show/98817900-ser-fuego-de-drag-n" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
-                                </div>
-                                <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
-                                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
-                                    <a href="https://www.verkami.com/projects/31397-ser-fuego-de-dragon-desenlace-de-la-trilogia-el-arbol-de-las-flores-negras" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
-                                        <div class="video-caption">
-                                            <img src="assets/images/general/logo_vkm.webp" alt="Logo" class="caption-logo" loading="lazy" width="82" height="60">
-                                            <span>Haz clic para ver el proyecto financiado en Verkami</span>
-                                        </div>
-                                    </a>
-                            </div>
-                        </div>
-                    </div>
+    <section id="inicio" class="hero">
+        <div class="hero-inner">
+            <p class="hero-kicker">Trilogía de fantasía oscura</p>
+            <h1 class="main-title">El Árbol de las <span class="title-accent">Flores Negras</span></h1>
+            <div class="hero-divider" aria-hidden="true"><span>✦</span></div>
+            <p class="hero-tagline">El Mal está a punto de plantar la semilla y desatar una terrible maldición. Vive una aventura donde el misterio, la magia y las decisiones difíciles marcaran el destino de los personajes.</p>
+            <div class="hero-showcase">
+                <div class="hero-covers" aria-hidden="true">
+                    <img src="assets/images/portadas/El-misterio-del-Bosque-Gris-480w.webp"
+                         alt="" width="300" height="450" loading="lazy" decoding="async" fetchpriority="low">
+                    <img src="assets/images/portadas/Las-sombras-del-mal-480w.webp"
+                         alt="" width="300" height="450" loading="lazy" decoding="async" fetchpriority="low">
+                    <img src="assets/images/portadas/Ser-fuego-de-dragon-480w.webp"
+                         alt="" width="300" height="450" loading="lazy" decoding="async" fetchpriority="low">
                 </div>
-                <button class="carousel-btn next" aria-label="Siguiente" disabled>&#8250;</button>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#libro-1">Explorar la trilogía</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- BLOGS -->
-    <section id="blogs" class="blog-section">
-        <div class="container">
-            <div class="hero-banner">
-                <div class="hero-banner-content">
-                    <h2 class="hero-banner-heading">Blogs en marcha ✍️</h2>
-                    <p class="hero-banner-text">
-                        Ya están publicadas las primeras entradas. Sigue el progreso de los proyectos:
-                    </p>
-                    <div class="hero-banner-btns">
-                        <a href="blog/disco/" class="btn-blog">
-                            <span class="btn-char left">&lt;  </span>
-                            <span class="btn-text">BLOG DISCO 🎸</span>
-                            <span class="btn-char right">  &gt;</span>
-                        </a>
-                        <a href="blog/essencia/" class="btn-blog">
-                            <span class="btn-char left">&lt;  </span>
-                            <span class="btn-text">LA QUINTA ESSÈNCIA ⚗️</span>
-                            <span class="btn-char right">  &gt;</span>
-                        </a>
+    <!-- LIBRO 1 -->
+    <section id="libro-1" class="book-section book-section--1" data-index="I" aria-labelledby="titulo-libro-1">
+        <div class="book-section-inner">
+            <figure class="book-cover-wrapper">
+                <img src="assets/images/portadas/El-misterio-del-Bosque-Gris.webp"
+                     srcset="assets/images/portadas/El-misterio-del-Bosque-Gris-480w.webp 480w, assets/images/portadas/El-misterio-del-Bosque-Gris-768w.webp 768w"
+                     sizes="(max-width: 900px) 80vw, 420px"
+                     loading="lazy"
+                     width="300" height="450"
+                     alt="Portada de El Misterio del Bosque Gris">
+            </figure>
+            <div class="book-details">
+                <span class="book-number">Libro 1</span>
+                <h2 id="titulo-libro-1">El Misterio del Bosque Gris</h2>
+                <div class="book-ornament" aria-hidden="true"><span>✦</span></div>
+                <div class="sinopsis-wrapper">
+                    <p class="book-sinopsis-short">Donald Talonne es un joven campesino que vive en la ciudad de Forbbings, situada en las faldas de los Montes Cercanos. Junto con su amigo Ron, ha descubierto en el Bosque Gris un enigmático cofre que cambiará su vida por completo. Su único contenido, una extraña semilla, lleva consigo una maldición que condenará al pueblo entero. Pero poco sospechan de la verdadera magnitud de este suceso.</p>
+                    <div id="more-1" class="fulltext" hidden aria-live="polite">
+                        <p>Si el árbol de las flores negras llegara a florecer, la Orden del Mal volvería a reinar. Haigol, el líder de la Orden del Bien, sabe que el fuego de dragón es la única arma capaz de destruir el árbol. Ha recibido una carta con un mensaje desconcertante: Donald es el elegido para liberar al último dragón azul.</p>
+                        <p>En una misión de la que depende la suerte del mundo, Donald y su compañero deberán llegar hasta el otro lado de la región de Tartamian para rescatar al último dragón azul. El mago Haigol les guiará para que Donald descubra el verdadero poder que reside en su interior.</p>
+                    </div>
+                    <button aria-expanded="false" aria-controls="more-1" class="read-more-btn"><span class="text">Leer más</span></button>
+                </div>
+                <div class="book-meta">
+                    <div class="rating-box">
+                        <span class="star-rating" data-rating="4.5" role="img" aria-label="4.5 de 5 estrellas"></span>
+                        <span class="rating-text">4.5/5</span>
+                        <a href="https://www.goodreads.com/book/show/32884751-el-misterio-del-bosque-gris" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
                     </div>
                 </div>
+                <div class="book-actions">
+                    <!-- Añade las URLs de compra y quita style="display: none;" -->
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
+                    <a href="https://www.youtube.com/watch?v=Fg9pwGJ4kY8" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
+                        <span class="video-caption"><span class="video-caption-icon" aria-hidden="true">▶</span> Ver el tráiler oficial</span>
+                    </a>
+                </div>
             </div>
+        </div>
+    </section>
+
+    <!-- LIBRO 2 -->
+    <section id="libro-2" class="book-section book-section--2 book-section--reverse" data-index="II" aria-labelledby="titulo-libro-2">
+        <div class="book-section-inner">
+            <figure class="book-cover-wrapper">
+                <img src="assets/images/portadas/Las-sombras-del-mal.webp"
+                     srcset="assets/images/portadas/Las-sombras-del-mal-480w.webp 480w"
+                     sizes="(max-width: 900px) 80vw, 420px"
+                     loading="lazy"
+                     width="300" height="450"
+                     alt="Portada de Las Sombras del Mal">
+            </figure>
+            <div class="book-details">
+                <span class="book-number">Libro 2</span>
+                <h2 id="titulo-libro-2">Las Sombras del Mal</h2>
+                <div class="book-ornament" aria-hidden="true"><span>✦</span></div>
+                <div class="sinopsis-wrapper">
+                    <p class="book-sinopsis-short">
+                        El tiempo corre en su contra. El árbol de las flores negras está creciendo. Rumores bajo el suelo pronostican el final de Forbbings. Las amenazas no dejan de crecer: la lluvia maldita en Lobos, la insurrección sectaria en Crossfaith...
+                    </p>
+                    <div id="more-2" class="fulltext" hidden aria-live="polite">
+                        <p>La Orden del Mal ha conseguido nuevos adeptos y prepara nuevas maniobras para evitar que el elegido pueda completar su misión. Haigol debe ganarse la confianza del campesino, mantener la moral alta y ofrecerle un regalo… pero la Orden del Mal quiere arrebatarle toda la esperanza.</p>
+                        <p>Por otro lado, Donald se siente cada vez más cerca de la magia. La Luz comienza a crecer en su interior. Su poder será lo único que le salvará de caer en las sombras del Mal.</p>
+                    </div>
+                    <button aria-expanded="false" aria-controls="more-2" class="read-more-btn"><span class="text">Leer más</span></button>
+                </div>
+                <div class="book-meta">
+                    <div class="rating-box">
+                        <span class="star-rating" data-rating="5.0" role="img" aria-label="5 de 5 estrellas"></span>
+                        <span class="rating-text">5/5</span>
+                        <a href="https://www.goodreads.com/book/show/42744872-las-sombras-del-mal" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
+                    </div>
+                </div>
+                <div class="book-actions">
+                    <!-- Añade las URLs de compra y quita style="display: none;" -->
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
+                    <a href="https://www.youtube.com/watch?v=ciIKTyzYPow" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
+                        <span class="video-caption"><span class="video-caption-icon" aria-hidden="true">▶</span> Ver el tráiler oficial</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIBRO 3 -->
+    <section id="libro-3" class="book-section book-section--3" data-index="III" aria-labelledby="titulo-libro-3">
+        <div class="book-section-inner">
+            <figure class="book-cover-wrapper">
+                <img src="assets/images/portadas/Ser-fuego-de-dragon.webp"
+                     srcset="assets/images/portadas/Ser-fuego-de-dragon-480w.webp 480w, assets/images/portadas/Ser-fuego-de-dragon-768w.webp 768w, assets/images/portadas/Ser-fuego-de-dragon-1200w.webp 1200w"
+                     sizes="(max-width: 900px) 80vw, 420px"
+                     loading="lazy"
+                     width="300" height="450"
+                     alt="Portada de Ser Fuego de Dragón">
+            </figure>
+            <div class="book-details">
+                <span class="book-number">Libro 3 (Final de la saga)</span>
+                <h2 id="titulo-libro-3">Ser Fuego de Dragón</h2>
+                <div class="book-ornament" aria-hidden="true"><span>✦</span></div>
+                <div class="sinopsis-wrapper">
+                    <p class="book-sinopsis-short">
+                        Donald Talonne descubrió su destino en “El misterio del Bosque Gris” y se vio atrapado en sus más temidas pesadillas en “Las Sombras del Mal”. Ahora continúa su viaje hacia la Isla Nublada, donde le espera el último dragón azul.
+                    </p>
+                    <div id="more-3" class="fulltext" hidden aria-live="polite">
+                        <p>El mundo observa conmocionado el crecimiento del árbol de las flores negras. En las ramas, que alcanzan ya las nubes, se aprecian oscuros bultos palpitantes.</p>
+                        <p>Nuestros protagonistas tomarán senderos distintos. Ronald se prepara para la batalla con el ejército de Edward bajo la tutela del general Dusk. Donald, junto a Haigol, llega a la Isla Nublada donde le aguarda el dragón azul, pero se encontrará con algo inesperado.</p>
+                        <p>Las criaturas mágicas de Tartamian salen de sus cuevas, madrigueras y bosques; han oído la voz de alarma. Si no unen fuerzas con los magos, no habrá futuro para nadie.</p>
+                    </div>
+                    <button aria-expanded="false" aria-controls="more-3" class="read-more-btn"><span class="text">Leer más</span></button>
+                </div>
+                <div class="book-meta">
+                    <div class="rating-box">
+                        <span class="star-rating" data-rating="5.0" role="img" aria-label="5 de 5 estrellas"></span>
+                        <span class="rating-text">5/5</span>
+                        <a href="https://www.goodreads.com/book/show/98817900-ser-fuego-de-drag-n" class="goodreads-link" target="_blank" rel="noopener noreferrer"><img src="assets/images/general/goodreads.webp" alt="Goodreads" class="goodreads-icon" loading="lazy" width="24" height="24"></a>
+                    </div>
+                </div>
+                <div class="book-actions">
+                    <!-- Añade las URLs de compra y quita style="display: none;" -->
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
+                    <a href="#" class="buy-link" style="display: none;" target="_blank" rel="noopener noreferrer">Comprar directo</a>
+                    <a href="https://www.verkami.com/projects/31397-ser-fuego-de-dragon-desenlace-de-la-trilogia-el-arbol-de-las-flores-negras" target="_blank" rel="noopener noreferrer" class="video-thumbnail-link">
+                        <span class="video-caption">
+                            <img src="assets/images/general/logo_vkm.webp" alt="Logo de Verkami" class="caption-logo" loading="lazy" width="82" height="60">
+                            <span>Proyecto financiado en Verkami</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTOR -->
+    <section class="author-section" aria-labelledby="autor-titulo">
+        <div class="author-section-inner">
+            <p class="author-kicker">Sobre el autor</p>
+            <h2 id="autor-titulo" class="author-title">Marc Ramos Bruach</h2>
+            <div class="book-ornament" aria-hidden="true"><span>✦</span></div>
+            <p class="author-text">Si quieres conocer más sobre el autor, sus otros proyectos y su trabajo, visita su página personal.</p>
+            <a class="author-link" href="https://elmarklarfacoses.es" target="_blank" rel="noopener noreferrer">elmarklarfacoses.es <span aria-hidden="true">↗</span></a>
         </div>
     </section>
 
@@ -200,13 +185,12 @@
     <!-- FOOTER -->
     <footer>
         <div class="container">
-            <p>© <span id="current-year"></span> Marc Ramos Bruach - Saga "El Árbol de las Flores Negras". Todos los derechos reservados.</p>            
+            <p>© <span id="current-year"></span> Marc Ramos Bruach - Saga "El Árbol de las Flores Negras". Todos los derechos reservados.</p>
         </div>
     </footer>
 
     <!-- SCRIPTS -->
     <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{})}</script>
-    <script src="assets/js/theme.js" defer></script>
     <script>document.addEventListener('DOMContentLoaded',function(){var e=document.getElementById('current-year');e&&(e.textContent=new Date().getFullYear())});</script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
@@ -227,74 +211,7 @@
                 });
             });
 
-            // Carrusel mejorado
-            const track = document.getElementById('carouselTrack');
-            const prevBtn = document.querySelector('.carousel-btn.prev');
-            const nextBtn = document.querySelector('.carousel-btn.next');
-
-            let cachedSlideWidth = track.clientWidth;
-            let cachedMaxScroll = track.scrollWidth - cachedSlideWidth;
-
-            function recalcCache() {
-                cachedSlideWidth = track.clientWidth;
-                cachedMaxScroll = track.scrollWidth - cachedSlideWidth;
-                updateArrows();
-            }
-
-            function updateArrows() {
-                const scrollLeft = track.scrollLeft;
-                prevBtn.disabled = scrollLeft <= 5;
-                nextBtn.disabled = scrollLeft >= cachedMaxScroll - 5;
-            }
-
-            prevBtn.addEventListener('click', () => {
-                track.scrollBy({ left: -cachedSlideWidth, behavior: 'smooth' });
-            });
-            nextBtn.addEventListener('click', () => {
-                track.scrollBy({ left: cachedSlideWidth, behavior: 'smooth' });
-            });
-
-            track.addEventListener('scroll', updateArrows);
-            window.addEventListener('resize', recalcCache);
-            updateArrows(); // Estado inicial
-
-            // Leer índice inicial antes de cualquier escritura DOM (evita reflow forzado)
-            const initialIdx = Math.round(track.scrollLeft / cachedSlideWidth);
-
-            // Navigation dots inside each cover wrapper
-            const coverWrappers = document.querySelectorAll('.book-cover-wrapper');
-            const slideCount = document.querySelectorAll('.book-slide').length;
-            coverWrappers.forEach((wrapper) => {
-                const dotsDiv = document.createElement('div');
-                dotsDiv.className = 'carousel-dots';
-                for (let i = 0; i < slideCount; i++) {
-                    const dot = document.createElement('button');
-                    dot.className = 'carousel-dot';
-                    dot.setAttribute('aria-label', `Ir a la diapositiva ${i + 1}`);
-                    dot.addEventListener('click', () => {
-                        track.scrollTo({ left: i * cachedSlideWidth, behavior: 'smooth' });
-                    });
-                    dotsDiv.appendChild(dot);
-                }
-                wrapper.after(dotsDiv);
-            });
-
-            function updateDots() {
-                const idx = Math.round(track.scrollLeft / cachedSlideWidth);
-                document.querySelectorAll('.book-slide').forEach((slide) => {
-                    const dots = slide.querySelectorAll('.carousel-dot');
-                    dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-                });
-            }
-
-            track.addEventListener('scroll', updateDots);
-            // Aplicar estado inicial con el índice guardado (sin nueva lectura geométrica)
-            document.querySelectorAll('.book-slide').forEach((slide) => {
-                const dots = slide.querySelectorAll('.carousel-dot');
-                dots.forEach((d, i) => d.classList.toggle('active', i === initialIdx));
-            });
-
-            // Inicializar estrellas ⭐ (después de todas las lecturas geométricas para evitar reflow forzado)
+            // Inicializar estrellas ⭐
             document.querySelectorAll('.star-rating').forEach(star => {
                 star.style.setProperty('--rating', parseFloat(star.dataset.rating) || 0);
             });
