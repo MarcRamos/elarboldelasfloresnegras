@@ -241,25 +241,29 @@ h1, h2, h3, h4, h5, h6, .logo {
 .book-section--2 { --section-glow: rgb(120 38 48 / 0.30); --glow-x: 74%; }
 .book-section--3 { --section-glow: rgb(36 68 92 / 0.32); --glow-x: 30%; }
 
-.book-section::before {
-    content: attr(data-index);
+.book-symbol {
     position: absolute;
     top: 50%;
-    left: -0.06em;
+    left: clamp(0.25rem, 1vw, 1rem);
     transform: translateY(-50%);
-    font-family: var(--font-fantasy);
-    font-size: clamp(11rem, 30vw, 27rem);
-    line-height: 0.8;
-    color: var(--pure-white);
-    opacity: 0.04;
+    height: clamp(10rem, 26vh, 17rem);
+    width: auto;
+    fill: none;
+    stroke: var(--pure-white);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.14;
     pointer-events: none;
     user-select: none;
     z-index: -1;
 }
 
-.book-section--reverse::before {
+.book-symbol path { vector-effect: non-scaling-stroke; }
+
+.book-section--reverse .book-symbol {
     left: auto;
-    right: -0.06em;
+    right: clamp(0.25rem, 1vw, 1rem);
 }
 
 .book-section::after {
@@ -709,6 +713,15 @@ footer {
 footer p { max-width: 65ch; margin: 0 auto; }
 
 /* ===== RESPONSIVE ===== */
+@media (max-width: 1320px) {
+    .book-symbol {
+        top: clamp(0.5rem, 1.5vh, 1rem);
+        transform: none;
+        height: clamp(3rem, 9vh, 5.5rem);
+        opacity: 0.2;
+    }
+}
+
 @media (max-width: 900px) {
     .book-section-inner,
     .book-section--reverse .book-section-inner {
@@ -720,7 +733,7 @@ footer p { max-width: 65ch; margin: 0 auto; }
         order: 0;
     }
     .book-cover-wrapper { max-width: 320px; }
-    .book-section::before { font-size: clamp(9rem, 42vw, 18rem); opacity: 0.05; }
+    .book-symbol { height: clamp(2.5rem, 9vw, 3.5rem); }
 
     .extra-card,
     .extra-card--reverse {
