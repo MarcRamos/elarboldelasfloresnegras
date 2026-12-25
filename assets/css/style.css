@@ -259,7 +259,14 @@ h1, h2, h3, h4, h5, h6, .logo {
     z-index: -1;
 }
 
-.book-symbol path { vector-effect: non-scaling-stroke; }
+.book-symbol path {
+    fill: none;
+    stroke: var(--pure-white);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
 
 .book-section--reverse .book-symbol {
     left: auto;
