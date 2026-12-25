@@ -1,0 +1,12 @@
+#!/bin/sh
+# Auto-minify style.css -> style.min.css before commit
+
+STYLE="assets/css/style.css"
+MINIFIED="assets/css/style.min.css"
+
+# Check if style.css is staged (added or modified)
+if git diff --cached --name-only -- "$STYLE" | grep -q "$STYLE"; then
+    echo "-> style.css changed, re-minifying..."
+    npm run minify:css
+    git add "$MINIFIED"
+fi

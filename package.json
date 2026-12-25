@@ -6,9 +6,13 @@
   "scripts": {
     "build": "eleventy",
     "serve": "eleventy --serve",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "minify:css": "esbuild assets/css/style.css --minify --outfile=assets/css/style.min.css",
+    "prepare": "husky"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6"
+    "@11ty/eleventy": "^3.1.6",
+    "esbuild": "^0.28.2",
+    "husky": "^9.1.7"
   }
 }
