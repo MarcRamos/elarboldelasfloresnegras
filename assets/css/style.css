@@ -524,6 +524,13 @@ html:has(.book-section[open]) {
     text-wrap: balance;
 }
 
+.book-year {
+    margin-top: 0.6rem;
+    color: var(--gold);
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
 .book-ornament {
     display: flex;
     align-items: center;
