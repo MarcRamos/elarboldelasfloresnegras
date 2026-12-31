@@ -903,7 +903,30 @@ footer {
     letter-spacing: 0.03em;
     border-top: 1px solid var(--line-subtle);
 }
-footer p { max-width: 65ch; margin: 0 auto; }
+footer p { text-wrap: balance; }
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1000px;
+}
+
+.footer-columns > * { padding: 0.5rem 2.5rem; }
+
+.footer-ai {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    border-left: 1px solid var(--line-subtle);
+    text-align: left;
+}
+
+.footer-ai img {
+    flex: none;
+    width: 64px;
+    height: 64px;
+}
 
 /* ===== RESPONSIVE ===== */
 /* Dos columnas sin hueco junto a la portada: el sello va en la esquina del dialog */
@@ -953,6 +976,13 @@ footer p { max-width: 65ch; margin: 0 auto; }
 }
 
 @media (max-width: 768px) {
+    .footer-columns { grid-template-columns: 1fr; }
+    .footer-columns > * { padding: 1.5rem 0; }
+    .footer-ai {
+        border-left: 0;
+        border-top: 1px solid var(--line-subtle);
+    }
+
     .hero {
         padding: 2.5rem 1.15rem 3.5rem;
     }
@@ -983,7 +1013,7 @@ footer p { max-width: 65ch; margin: 0 auto; }
         opacity: 0.16;
     }
     .book-details h2 { font-size: clamp(1.9rem, 9vw, 2.6rem); }
-    .book-number { font-size: 0.72rem; letter-spacing: 0.2em; }
+    .book-number { font-size: 0.72rem; letter-spacing: 0.08em; }
     .book-ornament { margin: 1rem 0 1.25rem; }
 
     .read-more-btn,
