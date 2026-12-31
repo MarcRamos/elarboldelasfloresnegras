@@ -276,80 +276,29 @@ h1, h2, h3, h4, h5, h6, .logo {
     transform: translateY(-8px);
 }
 
-/* Humo mágico: dos capas de ruido con el color del libro que suben en bucle, desfasadas
-   medio ciclo para que no haya cortes. --magic lo enciende y apaga con suavidad. */
-@property --magic {
-    syntax: '<number>';
-    inherits: true;
-    initial-value: 0;
-}
-
+/* Humo mágico: lo dibuja assets/js/smoke.js con estos dos colores por libro */
 .gallery-link { isolation: isolate; }
-.gallery-covers li:nth-child(1) { --smoke: #a56bff; --ember: #e3c8ff; }
+.gallery-covers li:nth-child(1) { --smoke: #8f4dff; --ember: #cfa3ff; }
 .gallery-covers li:nth-child(2) { --smoke: #f0432f; --ember: #ffb36b; }
 .gallery-covers li:nth-child(3) { --smoke: #3f9dff; --ember: #b8ecff; }
 
 .gallery-cover {
     position: relative;
-    --smoke-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 504 630' width='504' height='630' preserveAspectRatio='none'%3E%3Cfilter id='h' x='0' y='0' width='504' height='630' filterUnits='userSpaceOnUse'%3E%3CfeGaussianBlur in='SourceGraphic' stdDeviation='25' result='s'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.017 .008' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0'/%3E%3CfeComposite in2='s' operator='arithmetic' k2='3.6' k3='2.3' k4='-2.55'/%3E%3C/filter%3E%3Cg filter='url(%23h)'%3E%3Cpath fill='none' d='M0 0h504v630H0z'/%3E%3Crect x='36' y='42' width='432' height='542'/%3E%3C/g%3E%3C/svg%3E"); /* ruido con la silueta de la portada difuminada: bordes deshilachados */
     z-index: -1; /* el humo queda por detrás del título */
     display: block;
     width: 100%;
     margin-bottom: 1.25rem;
-    transition: --magic 0.55s, scale 0.55s; /* salida: fundido suave al quitar el ratón */
 }
 
-.gallery-link:hover .gallery-cover,
-.gallery-link:focus-visible .gallery-cover {
-    --magic: 1;
-    transition-duration: 0.12s; /* entrada rápida; la salida usa la duración base */
-}
-
-.gallery-cover::before,
-.gallery-cover::after {
-    content: '';
+/* Sobresale 130px arriba, 80px a los lados y 60px abajo (igual que en smoke.js) */
+.gallery-smoke {
     position: absolute;
-    inset: -15% -19% -7%;
+    top: -130px;
+    left: -80px;
     z-index: -1;
-    background: linear-gradient(to top, var(--ember), var(--smoke) 45%);
-    -webkit-mask: var(--smoke-noise) center / 100% 100%;
-    mask: var(--smoke-noise) center / 100% 100%;
-    opacity: 0;
+    width: calc(100% + 160px);
+    height: calc(100% + 190px);
     pointer-events: none;
-}
-
-/* Los delays negativos dejan cada capa en una fase visible al pasar el ratón:
-   sin esperar a que termine el fundido de --magic ni a llegar al pico del ciclo */
-.gallery-cover::before { animation: smoke-rise 2.4s linear -0.6s infinite paused; }
-.gallery-cover::after { animation: smoke-curl 2.4s linear -1.8s infinite paused; }
-
-/* Al entrar, el humo nace pequeño detrás de la portada y crece hasta su
-   tamaño: la propiedad `scale` se suma al `transform` del bucle de subida */
-.gallery-link:hover .gallery-cover::before,
-.gallery-link:focus-visible .gallery-cover::before {
-    animation: smoke-rise 2.4s linear -0.6s infinite running, smoke-grow 1.1s ease-out both;
-}
-
-.gallery-link:hover .gallery-cover::after,
-.gallery-link:focus-visible .gallery-cover::after {
-    animation: smoke-curl 2.4s linear -1.8s infinite running, smoke-grow 1.1s ease-out both;
-}
-
-@keyframes smoke-grow {
-    from { scale: 0.65; }
-    to { scale: 1; }
-}
-
-@keyframes smoke-rise {
-    from { opacity: 0; transform: translateY(5%) scale(0.94); }
-    50% { opacity: calc(var(--magic) * 0.6); }
-    to { opacity: 0; transform: translateY(-5%) scale(1.03); }
-}
-
-@keyframes smoke-curl {
-    from { opacity: 0; transform: translateY(5%) scale(-0.94, 0.94) rotate(2deg); }
-    50% { opacity: calc(var(--magic) * 0.6); }
-    to { opacity: 0; transform: translateY(-5%) scale(-1.03, 1.03) rotate(-2deg); }
 }
 
 .gallery-link .book-number { margin-bottom: 0.4rem; }
@@ -1079,18 +1028,4 @@ button:focus-visible,
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
-
-    /* El humo de la galería solo se anima con hover/foco (acción del usuario),
-       así que se mantiene vivo en vez de apagarlo del todo */
-    .gallery-cover::before,
-    .gallery-cover::after {
-        animation-duration: 2.4s, 1.1s !important;
-        animation-iteration-count: infinite, 1 !important;
-    }
-
-    /* …y su fundido de entrada/salida tampoco se aplasta a 0,01 ms */
-    .gallery-cover { transition-duration: 0.55s !important; }
-
-    .gallery-link:hover .gallery-cover,
-    .gallery-link:focus-visible .gallery-cover { transition-duration: 0.12s !important; }
 }
